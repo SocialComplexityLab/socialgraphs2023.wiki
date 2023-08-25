@@ -5,13 +5,13 @@ This page contains information about the assignments and the final project.
 One important thing is (of course) when the various assignments are due. Below is an overview
 
 * Assignment 1
-** Posted: During lecture 4.
-** Due: (find this info in the assignment itself)
-** Peergrading due: (one week after the hand-in time)
+    - Posted: During lecture 4.
+    - Due: (find this info in the assignment itself)
+    - Peergrading due: (one week after the hand-in time)
 * Assignment 2
-** Posted: During lecture 8.
-** Due: (find this info in the assignment itself)
-** Peergrading due: (one week after the assignment deadline)
+    - Posted: During lecture 8.
+    - Due: (find this info in the assignment itself)
+    - Peergrading due: (one week after the assignment deadline)
 
 ## Assignments 1 & 2
 
