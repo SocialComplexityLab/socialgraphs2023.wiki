@@ -6,7 +6,7 @@ The class is taught flipped classroom style, where the lecture and homework elem
 
 Slack Workspace
 
-* [Here](https://join.slack.com/t/socialgraphs2023/shared_invite/zt-221k6f3xg-W8dHK6q2eDgxf7_tP9iToA) you can find the Slack Workspace!
+*[Here](https://join.slack.com/t/socialgraphs2023/shared_invite/zt-221k6f3xg-W8dHK6q2eDgxf7_tP9iToA) you can find the Slack Workspace!
 
 Lectures
 
