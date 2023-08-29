@@ -1,2 +1,1 @@
-Here is an overview of the semester plan
-**Not uploaded yet**
+![](https://github.com/SocialComplexityLab/socialgraphs2023/blob/main/files/CourseDates.png)
