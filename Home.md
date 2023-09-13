@@ -10,6 +10,10 @@ Slack Workspace
 
 Lectures
 
+* [Week 3: Networks II](https://github.com/SocialComplexityLab/socialgraphs2023/blob/main/lectures/Week3.ipynb). It's time to cover the two discoveries that led to an explosion of work on networks around the change of the millennium. Two papers were published: the [Watts and Strogatz paper on small-worlds networks](https://www.nature.com/articles/30918) and the [Barabasi-Albert model on scale-free networks](https://www.science.org/doi/full/10.1126/science.286.5439.509). Finally, we will talk about the [configuration model](https://en.wikipedia.org/wiki/Configuration_model), an immensely useful network model and probably my favorite one. In case the link for the lecture does not work, you can also see the file here https://github.com/SocialComplexityLab/socialgraphs2023/blob/main/lectures/Week3.ipynb .
+    - _Reading_: Sections 3.5-3.10 **with emphasis** on 3.8 and 3.9; sections 4.1-4.8, and 5.1-5.5.
+
+
 * [Week 2: Networks I](https://github.com/SocialComplexityLab/socialgraphs2023/blob/main/lectures/Week2.ipynb). It's time to learn a bit more about networks. I have to admit that I love networks. I could talk about them for hours. And that's actually also what I'll be doing for today's lecture. Lots of info from me + some reading for you guys. I will follow up on last week's pictures of networks, and touch on topics such as "How can you use Python to study networks" and "Why are models of random networks useful?". Some amazing people from industry will also tell us about why knowing about networks could be useful outside of this class. In case the link above doesn't work, you can also see the file here on [github](https://github.com/SocialComplexityLab/socialgraphs2023/blob/main/lectures/Week2.ipynb).
 
     - _Reading:_ Chapter 2, and 3 (section 3.1-3.7 ... the most important part is 3.1-3.4, so focus on that) of Network Science. You can find the entire book online [here](http://barabasi.com/networksciencebook/).
