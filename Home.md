@@ -9,7 +9,7 @@ Slack Workspace
 * [Here](https://join.slack.com/t/socialgraphs2023/shared_invite/zt-221k6f3xg-W8dHK6q2eDgxf7_tP9iToA) you can find the Slack Workspace!
 
 Lectures
-* ***Week 5: Networks IV, Advanced measures***. You've done a lot of work retrieving the rapper networks from Wikipedia. Today the goal is to analyze it and learn something about both network science, rap music and Wikipedia itself along the way. 
+* [Week 5: Networks IV, Advanced measures](https://nbviewer.jupyter.org/github/socialcomplexitylab/socialgraphs2023/blob/master/lectures/Week4.ipynb). You've done a lot of work retrieving the rapper networks from Wikipedia. Today the goal is to analyze it and learn something about both network science, rap music and Wikipedia itself along the way. 
 
     - _Reading:_ This week, the reading is mostly for reference. It's for you to have a place to go, if you want more detailed information about the topics that I cover in the video lectures. Thus, I recommend you check out Chapter 9 of the network science book. In particular, we'll delve into section 9.4 in the exercises. We will also talk a little bit about degree correlations - you can read about those in Chapter 7.
 
