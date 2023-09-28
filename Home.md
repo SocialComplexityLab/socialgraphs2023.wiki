@@ -9,6 +9,10 @@ Slack Workspace
 * [Here](https://join.slack.com/t/socialgraphs2023/shared_invite/zt-221k6f3xg-W8dHK6q2eDgxf7_tP9iToA) you can find the Slack Workspace!
 
 Lectures
+* Week 6: [NLTK I, Getting started with NLTK (notebook not yet uploaded)](https://github.com/SocialComplexityLab/socialgraphs2023/blob/main/lectures/Week6.ipynb). Ok. So we're changing gears. We've looked at the rapper Wikipedia network. Now we'll put together the tools for working with the text. This first week is going to be a walk in the park - so we'll just be installing the software, reading the book a bit, and solving some exercises. Easy-peasy. (Plus, if you're behind, today's light load makes it a nice day to catch up on everything else).
+
+    - _Reading:_ Natural Language Processing with Python (NLPP) Chapter 1, Sections 1 to 4. (It's [free online](http://www.nltk.org/book/)) and NLPP Chapter 2 Sections 1 to 4.
+
 * [Week 5: Networks IV, Advanced measures](https://github.com/SocialComplexityLab/socialgraphs2023/blob/main/lectures/Week5.ipynb). You've done a lot of work retrieving the rapper networks from Wikipedia. Today the goal is to analyze it and learn something about both network science, rap music and Wikipedia itself along the way. 
 
     - _Reading:_ This week, the reading is mostly for reference. It's for you to have a place to go, if you want more detailed information about the topics that I cover in the video lectures. Thus, I recommend you check out Chapter 9 of the network science book. In particular, we'll delve into section 9.4 in the exercises. We will also talk a little bit about degree correlations - you can read about those in Chapter 7.
