@@ -9,7 +9,7 @@ Slack Workspace
 * [Here](https://join.slack.com/t/socialgraphs2023/shared_invite/zt-221k6f3xg-W8dHK6q2eDgxf7_tP9iToA) you can find the Slack Workspace!
 
 Lectures
-* [Week 6: NLTK I, Getting started with NLTK](https://github.com/SocialComplexityLab/socialgraphs2023/blob/main/lectures/Week6.ipynb). Ok. So we're changing gears. We've looked at the rapper Wikipedia network. Now we'll put together the tools for working with the text.
+* [Week 6: NLTK I, Getting started with NLTK](https://github.com/SocialComplexityLab/socialgraphs2023/blob/main/lectures/Week6.ipynb). Ok. So we're changing gears. We've looked at the rapper Wikipedia network. Now we'll put together the tools for working with the text. Today is all about getting familiar with the python library `nltk` and getting comfortable working with text. 
 
     - _Reading:_ Natural Language Processing with Python (NLPP) Chapter 1, Sections 1 to 4. (It's [free online](http://www.nltk.org/book/)) and NLPP Chapter 2 Sections 1 to 4.
 
