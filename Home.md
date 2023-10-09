@@ -9,6 +9,13 @@ Slack Workspace
 * [Here](https://join.slack.com/t/socialgraphs2023/shared_invite/zt-221k6f3xg-W8dHK6q2eDgxf7_tP9iToA) you can find the Slack Workspace!
 
 Lectures
+* [Week 7: NLTK II, A mixed bag of useful tricks](https://github.com/SocialComplexityLab/socialgraphs2023/blob/main/lectures/Week7.ipynb). Now, let's get real and work with some language/text. I'm taking you through the dreaded chapter 3 of NLPP, talking about TF-IDF as a way to summarize what is important about a document, and we'll be getting into sentiment.
+
+    - _Reading I:_ NLPP Chapter 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.9, and 3.10. It's not important that you go in-depth with everything here the key think is that you know that Chapter 3 of this book exists, and that it's a great place to return to if you're ever in need of an explanation of regular expressions, unicode, etc. We will also work with network communities.
+    - _Reading II:_ Check out [the wikipedia page for TF-IDF](https://en.wikipedia.org/wiki/Tf%E2%80%93idf).
+    - _Reading III:_ [Temporal Patterns of Happiness and Information in a Global Social Network: Hedonometrics and Twitter](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026752)
+    - _Reading IV:_ (Optional): Chapter 9 of the Network Science Book.
+
 * [Week 6: NLTK I, Getting started with NLTK](https://github.com/SocialComplexityLab/socialgraphs2023/blob/main/lectures/Week6.ipynb). Ok. So we're changing gears. We've looked at the rapper Wikipedia network. Now we'll put together the tools for working with the text. Today is all about getting familiar with the python library `nltk` and getting comfortable working with text. 
 
     - _Reading:_ Natural Language Processing with Python (NLPP) Chapter 1, Sections 1 to 4. (It's [free online](http://www.nltk.org/book/)) and NLPP Chapter 2 Sections 1 to 4.
