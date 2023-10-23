@@ -9,6 +9,10 @@ Slack Workspace
 * [Here](https://join.slack.com/t/socialgraphs2023/shared_invite/zt-221k6f3xg-W8dHK6q2eDgxf7_tP9iToA) you can find the Slack Workspace!
 
 Lectures
+
+* [Week 8: NLTK III](https://github.com/SocialComplexityLab/socialgraphs2023/blob/main/lectures/Week8.ipynb). We've reached the end of the lectures. And it's a good one! We start by finishing up the work that focuses on understanding the communities via their content by using TF-IDF based word-clouds. We then study topics in the rapper Wikipedia and learn about sentiment analysis! As usual, if the link above does not work, you can find the notebook [here (not uploaded yet)](https://github.com/SocialComplexityLab/socialgraphs2023/blob/main/lectures/Week8.ipynb)
+- _Reading:_ Reading: [Temporal Patterns of Happiness and Information in a Global Social Network: Hedonometrics and Twitter](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026752). Then check out [hedonometer.org](https://hedonometer.org/timeseries/en_all/) (Bonus: notice that the hedonometer stopped updating earlier this year. Why do you think it stopped? What lessons could you learn from this in your future work as a data professional?)
+
 * [Week 7: NLTK II, A mixed bag of useful tricks](https://github.com/SocialComplexityLab/socialgraphs2023/blob/main/lectures/Week7.ipynb). Now, let's get real and work with some language/text. I'm taking you through the dreaded chapter 3 of NLPP, talking about TF-IDF as a way to summarize what is important about a document, and we'll be getting into sentiment.
 
     - _Reading I:_ NLPP Chapter 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.9, and 3.10. It's not important that you go in-depth with everything here the key think is that you know that Chapter 3 of this book exists, and that it's a great place to return to if you're ever in need of an explanation of regular expressions, unicode, etc. We will also work with network communities.
