@@ -91,7 +91,7 @@ The notebook should contain your analysis and code. Please structure it into the
 
         - You should write (just briefly) which group member was the main responsible for which elements of the assignment. (I want you guys to understand every part of the assignment, but usually, someone took the leading role on certain portions of the work. That is what you should explain).
 
-    - It is **not** OK simply to write "All group members contributed equally".
+        - It is **not** OK simply to write "All group members contributed equally".
 
 ### Some additional notes:
 
