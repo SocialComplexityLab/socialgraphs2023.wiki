@@ -65,15 +65,15 @@ link to video
 
 The paper should have all the elements that are in the templates (links below):
 
-    Abstract
-    Significance Statement
-    Introduction
-    Results
-    Discussion
-    Methods
-    References
+- Abstract
+- Significance Statement
+- Introduction
+- Results
+- Discussion
+- Methods
+- References
 
-In the video I discuss tips & tricks that will bring success. Also, use the template's author contributions (it is not OK simply to write "All group members contributed equally".).
+In the video, I discuss tips & tricks that will bring success. Also, use the template's author contributions (it is not OK simply to write "All group members contributed equally".).
 
 The paper has a **maximum length of 5 pages** (everything must be within those 5 pages, also the references) and **no more than 5 figures**. Less/shorter is OK, longer is not OK.
 
