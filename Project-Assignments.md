@@ -60,7 +60,7 @@ The website should be self-contained and tell the story of your dataset without 
     - There should be download options for data sets (so the user can play around).
     - You must link to the Explainer Notebook (more details below) that explains the details of your analysis (including all of the machine learning, the model selection, etc). You can achieve this with a link to an IPython notebook display on the [nbviewer](http://nbviewer.jupyter.org/).
 
-For hosting, we recommend using your DTU website or [github pages](https://pages.github.com/). [Here **Link currently missing**](), I have put together a starting tutorial to set up your website with GitHub and Hugo!
+For hosting, we recommend using your DTU website or [github pages](https://pages.github.com/). [Here](https://github.com/SocialComplexityLab/socialgraphs2023/blob/main/files/WebsiteTutorial.ipynb), I have put together a starting tutorial to set up your website with GitHub and Hugo!
 
 ### More on the explainer notebook
 
