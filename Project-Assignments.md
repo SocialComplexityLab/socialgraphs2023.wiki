@@ -6,12 +6,12 @@ The point is simply that we've been working on understanding networks and natura
 
 Here are some example datasets that might be fun to work with.
 
-    - Specialized wikis for whatever you're into. E.g.
-        - [Wookiepedia](http://starwars.wikia.com/wiki/Main_Page)
-        - [Game of Thrones Wiki](http://gameofthrones.wikia.com/wiki/Game_of_Thrones_Wiki)
-        - [Simpson's Wiki](http://simpsons.wikia.com/wiki/Simpsons_Wiki) or one of the other Simpson's wikis.
-        - [Bruce base](http://brucebase.wikidot.com/)
-        - Etc, etc.
+- Specialized wikis for whatever you're into. E.g.
+    - [Wookiepedia](http://starwars.wikia.com/wiki/Main_Page)
+    - [Game of Thrones Wiki](http://gameofthrones.wikia.com/wiki/Game_of_Thrones_Wiki)
+    - [Simpson's Wiki](http://simpsons.wikia.com/wiki/Simpsons_Wiki) or one of the other Simpson's wikis.
+    - [Bruce base](http://brucebase.wikidot.com/)
+    - Etc, etc.
     - IMDb (networks of movies connected by actors), reviews of movies, movie durations, etc. For movie-datasets, also check out https://grouplens.org/datasets/movielens/latest/
     - [Wikileaks](https://wikileaks.org/index.en.html)
     - More examples can be found in [Jim Bagrow's list](http://bagrow.com/dsv/datasets.html)
@@ -27,12 +27,12 @@ You will be working together in groups just as for the first two assignments. Fo
 
 The first part of the final project is a **2-minute movie**, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can 'steal' your ideas (and you can steal ideas from them). The movie must contain the following:
 
-    - An explanation of the central idea behind your final project (What is the idea? Why is it interesting? Which datasets did you need to explore the idea? How did you download them?)
-    - A walk-through of your preliminary data analysis, addressing
-        - What is the total size of your data? (MB, number of pages, other variables, etc.)
-        - What is the network you will be analyzing? (number of nodes? number of links?, degree distributions, what are node attributes?, etc.)
-        - What is the text you will be analyzing?
-        - How will you tie networks and text together in your paper?
+- An explanation of the central idea behind your final project (What is the idea? Why is it interesting? Which datasets did you need to explore the idea? How did you download them?)
+- A walk-through of your preliminary data analysis, addressing
+    - What is the total size of your data? (MB, number of pages, other variables, etc.)
+    - What is the network you will be analyzing? (number of nodes? number of links?, degree distributions, what are node attributes?, etc.)
+    - What is the text you will be analyzing?
+    - How will you tie networks and text together in your paper?
 
 But other than that, there are no constraints on the video format. We appreciate funny/inventive/beautiful movies, although the academic content is most important. Note, that we will display the movie to the entire class.
 
@@ -91,8 +91,8 @@ The notebook is where we go to check exactly what you did to get your analysis. 
 
 Please also add the following further details about your data and analysis,
 
-    - Write in more detail about your choices in data cleaning and preprocessing
-    . Did you do analyses / calculate statistics that didn't make it to the main text, put them here, but clearly mark that these did not make it into the main text.
+- Write in more detail about your choices in data cleaning and preprocessing
+- Did you do analyses / calculate statistics that didn't make it to the main text, put them here, but clearly mark that these did not make it into the main text.
 
 ## Think we consider when grading your projects
 - The main point is to show off what you've learned in the course, so the first thing is to make sure your dataset contains both networks and text.
