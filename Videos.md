@@ -1,6 +1,6 @@
 This page contains example videos from previous years for your viewing pleasure and inspiration. The videos are in no particular order. Note that the instructions for creating the videos below might be different from the instructions you received (there were extra requirements in 2015 and 2016), so remember that these are mostly for project inspiration, not format inspiration.
 
-    * https://www.youtube.com/watch?v=DqjzWKfjZJc
+    * (https://www.youtube.com/watch?v=DqjzWKfjZJc)[https://www.youtube.com/watch?v=DqjzWKfjZJc]
     * https://www.youtube.com/watch?v=Z7GiJ_6aNvc
     * https://www.youtube.com/watch?v=3QYyPi7ac7E
     * https://vimeo.com/191628155
