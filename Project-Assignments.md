@@ -56,7 +56,7 @@ It doesn't have to be something super fancy. Maybe your finding is just that the
 
 ### More about the paper
 
-This part of the assignment is quite free. The main point of the website is to present your idea and analyses to the world in a way that showcases your use of what you've learned in class. It can be as simple as an old-fashioned static web page, and as complicated as you want it to be. Let your creativity run wild (but keep in mind that this is not a coding class - we care mostly about content and analysis).
+This part of the assignment is quite free. The main point of the paper is to present your idea and analyses to the world in a way that showcases your use of what you've learned in class. 
 
 **Super important video** Click on the link below to hear me talk about the elements of scientific papers.
 [**Video not produced yet**]()
