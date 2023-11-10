@@ -38,7 +38,7 @@ But other than that, there are no constraints on the video format. We appreciate
 
 I've put some example videos [here](https://github.com/SocialComplexityLab/socialgraphs2023/wiki/Videos) for your viewing pleasure.
 
-> Handing in the assignment: You should upload your videos to the following online resource **(not updated yet)** (the higher the resolution the better) and submit the link to [peergrade](http://peergrade.io/).
+> Handing in the assignment: You should upload your videos to [vimeo.com](https://vimeo.com/) (the higher the resolution the better) and submit the link to [peergrade](http://peergrade.io/) (in the assignment called Project A).
 
 You have 2 weeks to create the video presentation.
 
