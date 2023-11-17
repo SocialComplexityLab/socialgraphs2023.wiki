@@ -59,9 +59,7 @@ It doesn't have to be something super fancy. Maybe your finding is just that the
 This part of the assignment is quite free. The main point of the paper is to present your idea and analyses to the world in a way that showcases your use of what you've learned in class. 
 
 **Super important video** Click on the link below to hear me talk about the elements of scientific papers.
-[**Video not produced yet**]()
-
-link to video
+[Link to video](https://www.dropbox.com/scl/fi/ninq9yj90yr6ud1iw06xt/ProjectPaper.mp4?rlkey=cvchrjs35bmiuwgda8pmq6r4m&dl=0)
 
 The paper should have all the elements that are in the templates (links below):
 
@@ -98,7 +96,7 @@ Please also add the following further details about your data and analysis,
 - The main point is to show off what you've learned in the course, so the first thing is to make sure your dataset contains both networks and text.
 - It is also important that you do a thorough analysis that shows what you've learned in the class. (And we can only know about this if you use and show key parts of that analysis in the paper 
 - Did you manage to get to a research finding about your dataset? (And not just reproduce the analyses from the lectures on your own dataset)
-- All the formal things in the [paper-writing video **(not uploaded yet)**](). Good abstract, Intro, etc. Informative figures with thoughtful captions, etc. The right references. Readable text.
+- All the formal things in the [paper-writing video](https://www.dropbox.com/scl/fi/ninq9yj90yr6ud1iw06xt/ProjectPaper.mp4?rlkey=cvchrjs35bmiuwgda8pmq6r4m&dl=0). Good abstract, Intro, etc. Informative figures with thoughtful captions, etc. The right references. Readable text.
 - A well-structured and pleasant-to-read explainer notebook.
 
 ## Frequently asked questions
